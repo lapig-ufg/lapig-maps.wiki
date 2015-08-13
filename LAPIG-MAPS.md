@@ -1,4 +1,3 @@
-# LAPIG-MAPS
 Plataforma WebGIS desenvolvida em conformidade com os padrões da Open Geospatial Consortium.
 
 * [Quadro de idéias](ideias)
