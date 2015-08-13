@@ -1,5 +1,5 @@
 Plataforma WebGIS desenvolvida em conformidade com os padrões da Open Geospatial Consortium.
 
 * [Quadro de idéias](Quadro-de-idéias)
-* [Processo de aquisição e busca de dados geográficos](processo-busca-dados-geo)
+* [Processo de aquisição e busca de dados geográficos](Processo de aquisição e busca de dados geográficos)
 * [Hagen's Filter](hagens-filter)
