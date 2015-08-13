@@ -11,3 +11,4 @@
  * DMSP;
  * Hansen Global Forest;
  * TRMM;
+* Apresentar o nome dos municípios a partir de uma determinada escala.
