@@ -1,0 +1,15 @@
+# Quadro de idéias
+
+* Integração com as coleções de imagens do Earth Engine:
+ * Landsat 8 (TOA)
+ * Landsat 7 (TOA,SR)
+ * Landsat 5 (TOA,SR)
+ * MOD11A2;
+ * MOD13Q1;
+ * MOD09;
+ * MCD45A1;
+ * MCD12Q1;
+ * SRTM (30m);
+ * DMSP;
+ * Hansen Global Forest;
+ * TRMM;
