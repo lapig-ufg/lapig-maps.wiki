@@ -11,4 +11,14 @@
  * DMSP;
  * Hansen Global Forest;
  * TRMM;
-* Apresentar o nome dos municípios a partir de uma determinada escala.
+* Apresentar o nome dos municípios a partir de uma determinada escala;
+* Opção para mostrar apenas o contorno dos mapas;
+* Ferramenta de inteligência territorial:
+ * Parâmetros:
+  * Coordenada
+  * Raio de Análise
+ * Saída:
+  * Mapa de pastagens [Setor Censitário | Município];
+  * Mapa de rebanho bovinho [Município];
+  * Raio de análise;
+  * Informações sumarizadas do raio de análise;
