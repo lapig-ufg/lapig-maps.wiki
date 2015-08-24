@@ -1,7 +1,7 @@
 ![](https://raw.githubusercontent.com/lapig-ufg/lapig-maps/master/proj/tools/time-series/canvas-1.jpg)
 
 ### Dados:
-* Listagem:
+* [Lista de camadas](https://github.com/lapig-ufg/lapig-maps/raw/master/proj/tools/time-series/earth-engine-layers.ods)
 * Metadados:
  * Descrição
  * Satélite
