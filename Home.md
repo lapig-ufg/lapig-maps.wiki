@@ -4,4 +4,4 @@ Plataforma WebGIS desenvolvida em conformidade com os padrões da Open Geospatia
 * [Processo de aquisição e busca de dados geográficos](Processo-de-aquisição-e-busca-de-dados-geográficos)
 * [Hagens Filter](Hagens-Filter)
 * Ferramentas:
- * [Séries Temporais](Ferramenta: Séries Temporais)
+ * [Séries Temporais](Ferramenta de Séries Temporais)
