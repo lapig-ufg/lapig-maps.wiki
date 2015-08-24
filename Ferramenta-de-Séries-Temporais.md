@@ -1,3 +1,5 @@
+![](https://raw.githubusercontent.com/lapig-ufg/lapig-maps/master/proj/tools/time-series/canvas-1.jpg)
+
 ### Dados:
 * Listagem:
 * Metadados:
