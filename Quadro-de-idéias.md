@@ -22,3 +22,4 @@
   * Mapa de rebanho bovinho [Município];
   * Raio de análise;
   * Informações sumarizadas do raio de análise;
+* Monitorar a quantidade de visualizações e download das camadas geográficas
