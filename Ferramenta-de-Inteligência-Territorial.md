@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/lapig-ufg/lapig-maps/master/proj/tools/spatial-intelligence/canvas.jpg)
