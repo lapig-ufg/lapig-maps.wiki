@@ -23,3 +23,7 @@
   * Raio de análise;
   * Informações sumarizadas do raio de análise;
 * Monitorar a quantidade de visualizações e download das camadas geográficas
+* Centralizar a criação e manipulação de coordenadas geográficas em um único componente
+ * Salvar coordenadas na sessão do usuário
+ * Uma coordenada pode ser utilizada em qualquer ferramenta de análise: Series temporais, inteligência territorial, centralização na coordenada, relatório de informação nas proximidades da coordenada
+ * Uma coordenada pode ser analisada em dimensões temporais e espaciais. Como tornar isso intuitivo para o usuário ? Como fundir esses dois tipos de análises e um resultado de fácil compreensão ?
