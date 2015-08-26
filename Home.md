@@ -5,3 +5,4 @@ Plataforma WebGIS desenvolvida em conformidade com os padrões da Open Geospatia
 * [Hagens Filter](Hagens-Filter)
 * Ferramentas:
  * [Séries Temporais](Ferramenta de Séries Temporais)
+ * [Inteligência Territorial](Ferramenta de Inteligência Territorial)
