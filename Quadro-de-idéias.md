@@ -27,3 +27,4 @@
  * Salvar coordenadas na sessão do usuário
  * Uma coordenada pode ser utilizada em qualquer ferramenta de análise: Series temporais, inteligência territorial, centralização na coordenada, pesquisa de camadas, relatório de informação nas proximidades da coordenada
  * Uma coordenada pode ser analisada em dimensões temporais e espaciais. Como tornar isso intuitivo para o usuário ? Como fundir esses dois tipos de análises e um resultado de fácil compreensão ?
+ * O desafio está tornar essas análises acessíveis, facilitando a consulta e a interpretação dos dados.
