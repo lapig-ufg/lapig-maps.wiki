@@ -33,3 +33,8 @@
  * O desafio está tornar essas análises acessíveis, facilitando a consulta e a interpretação dos dados.
 * Ferramenta QGis:
  * Cálculo de área - script para automatizar cálculo e junção da informação com shape de município (e outros semelhantes);
+* Séries temporais:
+ * Composite Landsat
+ * Upload de coordenadas geográficas
+ * Média anual (Out-Abril)
+ * Cálculo de regiões
