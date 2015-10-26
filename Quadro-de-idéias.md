@@ -1,3 +1,4 @@
+* Hash (assinatura digital) LAPIG/UFG download;
 * Integração com as coleções de imagens do Earth Engine:
  * Landsat 8 (TOA)
  * Landsat 7 (TOA,SR)
