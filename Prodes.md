@@ -16,11 +16,11 @@ Análise dos desmatamentos do tipo corte raso superior a 6,25 ha de ocorrência 
 - dsf_nv_02: desmatamento ocorrido sobre nuvem por 2 anos
 - resíduo: desmatamentos não detectados ocorridos nos anos anteriores
 
-* Não é contabilizado os desmatamentos ocorridos nas categorias não_floresta e não_floresta2.
+Não é contabilizado os desmatamentos ocorridos nas categorias não_floresta e não_floresta2.
 
 3.Taxa de Desmatamento:
 - somatório dos incrementos (desmatamento, dsf_nv, resíduos).
 
-* Foram detectados deslocamentos nos Shapes dos anos 2000, 2002, 2003 e 2004 em relação aos anos á partir de 2005, sendo que para o ano de 2001 alguns Shapes, também teve deslocamento em relação aos outros anos.
+Foram detectados deslocamentos nos Shapes dos anos 2000, 2002, 2003 e 2004 em relação aos anos á partir de 2005, sendo que para o ano de 2001 alguns Shapes, também teve deslocamento em relação aos outros anos.
 
 
