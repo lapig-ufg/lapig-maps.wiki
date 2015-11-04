@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/lapig-ufg/pastagem.org/master/src/images/Padroniza%C3%A7%C3%A3o%20de%20dados.png)
