@@ -7,3 +7,4 @@ Plataforma WebGIS desenvolvida em conformidade com os padrões da Open Geospatia
 * Ferramentas:
  * [Séries Temporais](Ferramenta de Séries Temporais)
  * [Inteligência Territorial](Ferramenta de Inteligência Territorial)
+ * [Ferramenta de Impressão de Mapas](Ferramenta de Impressão de Mapas)
