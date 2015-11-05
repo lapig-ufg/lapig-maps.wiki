@@ -1,0 +1,11 @@
+## Padrões INDE
+
+* Sistema de Referência SIRGAS: Sirgas 2000
+* -EDGV/Nomes Geográficos- +[Não somos produtores de dados]+
+* -Metadados: MGB- +[Não somos produtores de dados]+
+* Serviços:
+* WMS (Visualização)
+* -WFS/WCS (Download)- +[O serviço não funciona corretamente para grandes volumes de dados]+
+* SLD (Estilização)
+* -WPS (Processamento)- +[Alta custo/benefício para funcionalidades de análise]+
+* -CSW (Metadados)- +[Não se aplica na ausência de metadados]+
