@@ -10,3 +10,4 @@
   * [Nomenclatura de Dados](Nomenclatura de Dados)
 * [Remoção/Correção de Inconsistências Simples](Remoção/Correção de Inconsistências Simples)
 * [Criar Legenda](Criar Legenda)
+* [Padrões INDE](Padrões INDE)
