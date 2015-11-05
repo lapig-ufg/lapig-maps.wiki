@@ -8,3 +8,4 @@
 * Nomenclatura
   * [Nomenclatura de Arquivos](Nomenclatura de Arquivos)
   * [Nomenclatura de Dados](Nomenclatura de Dados)
+* [Remoção/Correção de Inconsistências Simples](Remoção/Correção de Inconsistências Simples)
