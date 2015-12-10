@@ -2,7 +2,7 @@
 
 ### Extração dos polígonos de desmatamento com base no dado de área antrópica
 
-* Pegar o ano anterior e subtrair do ano subsequente utilizando a opção Vetor - Geoprocessamento - Diferença do Qgis.
+* Pegar o ano posterior e subtrair do ano anterior utilizando a opção Vetor - Geoprocessamento - Diferença do Qgis.
 
 ### Cálculo da área desmatada 
 
