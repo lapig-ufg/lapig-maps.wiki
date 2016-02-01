@@ -26,3 +26,4 @@ Futuras Implementações
 * Quadro com mapa de localização do estado ou do município.
 * Opção de trocar o painel de legenda para o lado esquerdo do mapa. Por padrão ele vem do lado direito.
 ________________________________________________________________________________________________________
+oi
