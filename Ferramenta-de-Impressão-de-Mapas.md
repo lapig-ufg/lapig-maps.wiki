@@ -16,3 +16,12 @@ O usuário poderá digitar um título de descrição de sua escolha.
 1. Impressão do Mapa
 ![](https://github.com/lapig-ufg/lapig-maps/blob/master/proj/tools/print/canvas4.JPG)
 Imprime a página personalizada do mapa!
+
+
+
+_____________________________________________________________
+Futuras Implementações
+* Inserção da rosa dos ventos e escala em barra na impressão do mapa.
+* Grade de coordenadas geográficas em volta do mapa.
+* Quadro com mapa de localização do estado ou do município.
+* Opção de trocar o painel de legenda para o lado esquerdo do mapa. Por padrão ele vem do lado direito.
