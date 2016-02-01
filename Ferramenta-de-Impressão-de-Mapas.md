@@ -19,9 +19,10 @@ Imprime a página personalizada do mapa!
 
 
 
-_____________________________________________________________
+________________________________________________________________________________________________________
 Futuras Implementações
 * Inserção da rosa dos ventos e escala em barra na impressão do mapa.
 * Grade de coordenadas geográficas em volta do mapa.
 * Quadro com mapa de localização do estado ou do município.
 * Opção de trocar o painel de legenda para o lado esquerdo do mapa. Por padrão ele vem do lado direito.
+________________________________________________________________________________________________________
