@@ -39,3 +39,6 @@
  * Upload de coordenadas geográficas
  * Média anual (Out-Abril)
  * Cálculo de regiões
+* Ferramenta de compartilhamento de dados:
+ * Pontos
+ * Shapefiles
