@@ -42,3 +42,6 @@
 * Ferramenta de compartilhamento de dados:
  * Pontos
  * Shapefiles
+* Ferramenta de impressão:
+ * Melhorar o tamanho e o formato da legenda para layers com muitas classes
+ * Escala numerica ou de barra
