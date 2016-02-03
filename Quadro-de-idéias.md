@@ -25,6 +25,8 @@
  * O desafio está tornar essas análises acessíveis, facilitando a consulta e a interpretação dos dados.
 * Ferramenta QGis:
  * Hagen's filter
+ * Random Forest
+ * MODIS VI Quality Filter
 * Séries temporais:
  * Composite Landsat
  * Upload de coordenadas geográficas
