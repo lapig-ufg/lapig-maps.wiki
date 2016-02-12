@@ -13,7 +13,7 @@
 ### Interpolação:
 * Algoritmos:
  * Savitzyky-Golay
- * Heigen's Filter
+ * [Hagens's Filter](http://www.appliedgeosolutions.com/?page_id=91)
 * Mostrar informações sobre os algoritmos
 
 ### Estatísticas Básicas
@@ -27,3 +27,25 @@
  * Polígono desenhado pelo usuário
  * Polígono existente em outras camadas da base de dados (GetFeatureInfo)
 * Histórico de consultas
+
+### Cadastro de pontos
+[]!(https://github.com/lapig-ufg/lapig-maps/blob/master/proj/tools/print/canvas5.JPG)
+
+* Opção de raio de análise
+ * Realiza média dos valores dentro do raio.
+* Mapa para pré-visualização e seleção de pontos.
+
+### Tendências
+[]!(https://github.com/lapig-ufg/lapig-maps/blob/master/proj/tools/print/canvas6.JPG)
+
+* Visão de tendências para a ferramenta de séries temporais.
+ * Permite analisar a tendência intrínseca à série temporal.
+* Algoritmo: [BFAST](https://cran.r-project.org/web/packages/bfast/index.html)
+
+* Permite uso de filtros:
+ * Savitzky-Golay
+ * [Hagens's Filter](http://www.appliedgeosolutions.com/?page_id=91)
+* Operações básicas:
+ * Ano (média)
+ * Mês-ano (média)
+* Ajuste de peŕiodo de análise
