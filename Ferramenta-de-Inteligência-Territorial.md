@@ -1,7 +1,7 @@
 ![](https://raw.githubusercontent.com/lapig-ufg/lapig-maps/master/proj/tools/spatial-intelligence/canvas.jpg)
 
 ### Dados:
-* Rabanho bovino
+* Rebanho bovino
 * Área ocupada por pastagem:
  * Utilizar mapa síntese
 * Desmatamento:
