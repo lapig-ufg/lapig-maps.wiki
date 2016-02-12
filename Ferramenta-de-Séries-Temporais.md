@@ -43,7 +43,7 @@
 
 * Algoritmo: [BFAST](https://cran.r-project.org/web/packages/bfast/index.html)
 
-* Ajuste de peŕiodo de análise
+* Ajuste de período de análise
 * Permite uso de filtros:
  * Savitzky-Golay
  * [Hagens's Filter](http://www.appliedgeosolutions.com/?page_id=91)
