@@ -40,8 +40,10 @@
 
 * Visão de tendências para a ferramenta de séries temporais.
  * Permite analisar a tendência intrínseca à série temporal.
-* Ajuste de peŕiodo de análise
+
 * Algoritmo: [BFAST](https://cran.r-project.org/web/packages/bfast/index.html)
+
+* Ajuste de peŕiodo de análise
 * Permite uso de filtros:
  * Savitzky-Golay
  * [Hagens's Filter](http://www.appliedgeosolutions.com/?page_id=91)
