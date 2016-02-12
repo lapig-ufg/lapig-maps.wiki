@@ -29,14 +29,14 @@
 * Histórico de consultas
 
 ### Cadastro de pontos
-[]!(https://github.com/lapig-ufg/lapig-maps/blob/master/proj/tools/print/canvas5.JPG)
+![](https://github.com/lapig-ufg/lapig-maps/blob/master/proj/tools/print/canvas5.JPG)
 
 * Opção de raio de análise
  * Realiza média dos valores dentro do raio.
 * Mapa para pré-visualização e seleção de pontos.
 
 ### Tendências
-[]!(https://github.com/lapig-ufg/lapig-maps/blob/master/proj/tools/print/canvas6.JPG)
+![](https://github.com/lapig-ufg/lapig-maps/blob/master/proj/tools/print/canvas6.JPG)
 
 * Visão de tendências para a ferramenta de séries temporais.
  * Permite analisar a tendência intrínseca à série temporal.
@@ -45,6 +45,7 @@
 * Permite uso de filtros:
  * Savitzky-Golay
  * [Hagens's Filter](http://www.appliedgeosolutions.com/?page_id=91)
+
 * Operações básicas:
  * Ano (média)
  * Mês-ano (média)
