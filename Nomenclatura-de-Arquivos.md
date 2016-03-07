@@ -9,7 +9,6 @@
 * Fonte.
 
 ### Observação:
-O caractere utilizado para representar espaço em branco é “-”;
 O caractere delimitador dos itens da nomenclatura é “_”; 
 Ex.: “pa_br_queimadas_2500_2002_lapig”, “es_go_altimetria_100_2009_sieg”, “pa_br_evi_250_2014_033_lapig”.
 
