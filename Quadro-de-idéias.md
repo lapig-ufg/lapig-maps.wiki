@@ -40,3 +40,7 @@
  * Upload de coordenadas;
  * Upload de dados vetoriais (SHP e KML);
  * Compartilhar dados entre usuários;
+* Ferramenta de séries temporais:
+ * Análise de várias coordenadas/regiões e envio por email;
+ * Mostra o nome das coordenadas no mapa;
+ * Possibilidade de trocar os ícones;
