@@ -44,3 +44,5 @@
  * Análise de várias coordenadas/regiões e envio por email;
  * Mostra o nome das coordenadas no mapa;
  * Possibilidade de trocar os ícones;
+* Internacionalização:
+ * Botão para trocar o idioma;
