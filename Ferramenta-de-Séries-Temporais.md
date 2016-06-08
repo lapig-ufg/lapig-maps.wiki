@@ -50,3 +50,6 @@
 * Operações básicas:
  * Ano (média)
  * Mês-ano (média)
+
+### Novas Funcionalidades
+![](https://raw.githubusercontent.com/lapig-ufg/lapig-maps/master/proj/tools/time-series/new-features.jpg)
