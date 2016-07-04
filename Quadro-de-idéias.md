@@ -46,6 +46,14 @@
  * Possibilidade de trocar os ícones;
  * Personalização da série temporal (cor das linhas)
  * Quicklook da série temporal por data e área visualizada (Múltipla da resolução temporal)
+ * Utilizar BFAST multiprocesso (pacote foreach)
+ * Verificar possibilidade de uso do BFAST no landsat entre:
+  * Aplicar BFAST depois de aplicar o hagen's filter, utilizando fmask(cloud mask) como pixel reliability
+  * Verificar possibilidade de desconsiderar periodos faltando na série landsat para aplicação do BFAST
+ * Adicionar ao gráfico da tendência o intervalo de confidência dos breakpoints
+ * Possibilidade de mostrar os componentes sazonal e ruído
+ * Possibilidade de auto identificar o período mínimo de mudança de uma série, utilizando os intervalos de confidência dos breakpoints
+ * Criar o CSV com apenas os valores mostrados na tela para a aba de séries
 * Internacionalização:
  * Botão para trocar o idioma;
 * Ferramenta de Inteligência Territorial:
