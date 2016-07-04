@@ -42,7 +42,17 @@
  * Compartilhar dados entre usuários;
 * Ferramenta de séries temporais:
  * Análise de várias coordenadas/regiões e envio por email;
- * Mostra o nome das coordenadas no mapa;
+ * Mostrar o nome das coordenadas no mapa;
  * Possibilidade de trocar os ícones;
+ * Personalização da série temporal (cor das linhas)
+ * Quicklook da série temporal por data e área visualizada (Múltipla da resolução temporal)
 * Internacionalização:
  * Botão para trocar o idioma;
+* Ferramenta de Inteligência Territorial:
+ * Mapa por municípios, de todas as informações carregadas, para toda a região de interesse
+ * Novos dados: Licenças ambientais e dados de mineradoras
+ * Percentual do dado para toda a região
+ * Gráfico do dado para todos os municípios
+* Ferramentas de listagem de camadas:
+ * Inserir documentos nas informações de camadas
+ * Dicionário de dados
