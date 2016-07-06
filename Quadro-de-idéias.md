@@ -47,6 +47,7 @@
  * Personalização da série temporal (cor das linhas)
  * Quicklook da série temporal por data e área visualizada (Múltipla da resolução temporal)
  * Utilizar BFAST multiprocesso (pacote foreach)
+ * Pontos duplicados entre as áreas de sobreposição de duas cenas Landsat;
  * Verificar possibilidade de uso do BFAST no landsat entre:
   * Aplicar BFAST depois de aplicar o hagen's filter, utilizando fmask(cloud mask) como pixel reliability
   * Verificar possibilidade de desconsiderar periodos faltando na série landsat para aplicação do BFAST
