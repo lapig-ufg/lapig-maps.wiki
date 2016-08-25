@@ -37,6 +37,7 @@
 * **Ferramenta de FeatureInfo:**
  * Consultar dados temporais para um coordenada ou região;
  * Como o uso da terra evoluiu em uma região ? Como o desmatamento evoluiu em um município ?
+ * Ao abrir informações do Município, ter um botão para ir para a ferramenta de inteligência territorial, já com o Município selecionado/ pré-definido.
 * **Sessão do usuário:**
  * Upload de coordenadas;
  * Upload de dados vetoriais (SHP e KML);
