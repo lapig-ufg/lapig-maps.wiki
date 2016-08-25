@@ -26,6 +26,7 @@
  * Hagen's filter
  * Random Forest
  * MODIS VI Quality Filter
+ * Plugin que envia dados direto para o Mapa Interativo: Após a finalização de uma camada, criar um botão para envio direto para o Mapa Interativo, sem necessidade de executar script. No caso seria um botão "Enviar para o Mapa Interativo", ao clicar nele abriria uma tela para cadastro da camada "Nome, Descrição, Fonte, Escala...", depois disso seria necessário uma senha. Essa camada ficaria disponível para pré visualização, sendo necessário autorizar a sua inserção lá no Portal.
 * Séries temporais:
  * Composite Landsat
  * Upload de coordenadas geográficas
