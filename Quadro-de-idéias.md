@@ -56,6 +56,8 @@
  * Possibilidade de mostrar os componentes sazonal e ruído
  * Possibilidade de auto identificar o período mínimo de mudança de uma série, utilizando os intervalos de confidência dos breakpoints
  * Criar o CSV com apenas os valores mostrados na tela para a aba de séries
+ * Colocar um botão de ajuda no lado direito da ferramenta de séries temporais, com uma breve e direta informação do que são as Séries Temporais e Tendências(falar sobre o Bfast).
+ * Compartilhamento de pontos/coordenadas interessantes, por e-mail ou login...
 * **Internacionalização:**
  * Botão para trocar o idioma;
 * **Ferramenta de Inteligência Territorial:**
