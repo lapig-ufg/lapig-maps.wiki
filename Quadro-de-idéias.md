@@ -14,6 +14,7 @@
  * TRMM;
 * Apresentar o nome dos municípios a partir de uma determinada escala;
 * Opção para mostrar apenas o contorno dos mapas;
+* Limites dos estados, reforçar a cor/contorno pois fica quase imperceptível ao aplicar Zoom. Caso seja necessário até mesmo trocar a cor para vermelho por exemplo.
 * Monitorar a quantidade de visualizações e download das camadas geográficas
 * Divulgar o WMS do LAPIG-Maps
 * **Ferramentas de análise**
