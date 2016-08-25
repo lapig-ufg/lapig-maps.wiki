@@ -70,3 +70,5 @@
 * **Ferramentas de listagem de camadas:**
  * Inserir documentos nas informações de camadas
  * Dicionário de dados
+* **Ajuda:**
+ * Criar vídeos tutorial de cada uma das ferramentas. 
